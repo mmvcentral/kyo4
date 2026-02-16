@@ -1,0 +1,38 @@
+[Info]
+Name         = "Kyo-4"
+DisplayName  = "Kyo-4"
+VersionDate  = 08,07,2009
+MugenVersion = 06,14,2003
+Author       = "BAL";でもベースはjin氏の物です。
+Pal.Defaults = 1,2,3,4,5,6
+
+[Files]
+Cmd      = k-4.cmd
+Cns      = k-4.cns
+St       = k-4.cns
+St0      = k-4_n.cns
+St1      = k-4_s.cns
+St2      = k-4_h.cns
+St3      = k-4_-2-3.cns
+;St4      = test.cns              ;開発用
+;St5      = test2.cns              ;開発用その２
+StCommon = k-4_common.cns
+Sprite   = k-4.sff
+Anim     = k-4.air
+Sound    = k-4.snd
+
+;---カラーパレット---
+
+Pal1 = act/k-4_01.act   ;基本カラー
+Pal2 = act/k-4_02.act   ;パープルわかもと
+Pal3 = act/k-4_03.act   ;ブラウンわかもと
+Pal4 = act/k-4_04.act   ;グレー　わかもと
+Pal5 = act/k-4_05.act   ;イエローわかもと
+Pal6 = act/k-4_06.act   ;グリーンわかもと
+Pal7 = act/k-4_07.act   ;K-1もどき
+Pal8 = act/k-4_08.act   ;K-5もどき
+Pal9 = act/k-4_09.act   ;K-8もどき
+Pal10 = act/k-4_10.act  ;K-9もどき
+Pal11 = act/k-4_11.act  ;K-13もどき
+Pal12 = act/k-4_12.act  ;草薙もどき？
+
